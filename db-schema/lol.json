@@ -1,0 +1,26 @@
+{
+    "families":{
+        "sweet family":{
+            "parents":{
+                "1":{
+                    "username":"Louis123",
+                    "password":"asdsa43r34"
+                },
+                "2":{
+                    "username":"Louis123",
+                    "password":"asdsa43r34"
+                }
+            },
+            "kids": {
+                "1": {
+                    "username": "bar#",
+                    "location_id": "12345"
+                }
+            }
+        },
+        "mel family":{
+
+        }
+    }
+}
+
